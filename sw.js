@@ -1,5 +1,5 @@
-/* service worker Olimpia Sile Coach - versione 20261227070758 */
-const CACHE = 'olimpia-20261227070758';
+/* service worker Olimpia Sile Coach - versione 20261228070101 */
+const CACHE = 'olimpia-20261228070101';
 const CORE = ['index.html', 'giocatori.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/logo.png'];
 
 self.addEventListener('install', (e) => {
